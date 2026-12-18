@@ -100,6 +100,13 @@ def plain_text(text: str) -> str:
   text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
   text = re.sub(r"^(`{3,}|~{3,})(?!markdown|text).*?^\1\s*$", "", text, flags=re.S | re.M)  # drop code, keep markdown/text email blocks
   text = re.sub(r"^(`{3,}|~{3,}).*$", "", text, flags=re.M)
+  text = re.sub(r"^\s*\|?\s*:?-{3,}.*$", "", text, flags=re.M)  # table separator rows
+  text = re.sub(  # a table row: each cell becomes its own line; cells of two words or fewer (IDs, numbers, labels) are not prose
+    r"^\s*\|(.*)\|\s*$",
+    lambda m: "\n".join(c.strip() for c in m.group(1).split("|") if len(c.strip().split()) > 2),
+    text,
+    flags=re.M,
+  )
   text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
   text = re.sub(r"[*_`#>]", "", text)
   return re.sub(r"^\s*([-+•]|\d+\.)\s+", "", text, flags=re.M)

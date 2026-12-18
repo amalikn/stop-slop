@@ -105,6 +105,20 @@ class SlopMetrics(unittest.TestCase):
     self.assertEqual(sm.main(["/nonexistent/draft.md"]), 2)
 
 
+class Tables(unittest.TestCase):
+  """Table cells are measured as separate pieces of text; short label cells and separators are not prose."""
+
+  def test_cells_split(self) -> None:
+    """A table gives its long cells as sentences and drops IDs and labels.
+
+    Returns:
+      None.
+    """
+    text = "| No. | Problem | Coverage |\n|---|---|---|\n| 1.1 | Updating equipment is risky on every box. | Partly covered |\n"
+    rows = sm.measure(text)["sentence_list"]
+    self.assertEqual([r[0] for r in rows], ["Updating equipment is risky on every box."])
+
+
 class CompareDrafts(unittest.TestCase):
   """Proposed and sent versions align sentence by sentence."""
 
