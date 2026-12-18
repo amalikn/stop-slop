@@ -57,3 +57,36 @@
 > "The best teams optimize for learning, not productivity."
 
 **Changes:** Direct claim. No rhetorical scaffolding.
+
+---
+
+## Example 6: Status Email to a Non-technical Manager (headings and bullets kept)
+
+The writer likes bold labels and bullets, so the structure stays; the tells inside it go.
+
+**Before:**
+> **Summary of Team Feedback**
+>
+> - **Engagement:** All nine reviewers provided comprehensive feedback, underscoring strong alignment with the problem statements.
+> - **Refinements:** The changes requested sharpen the wording, ensuring each statement accurately reflects operational realities.
+> - **New Additions:** Additional points were raised, highlighting critical gaps in monitoring, configuration, and certification.
+>
+> **Next Steps**
+>
+> The next steps involve a streamlined second round, allowing the team to validate changes and foster shared ownership.
+
+**After:**
+> **What came back from the team**
+>
+> - All nine reviewers went through it. Most agreed with the problems as written, and nobody asked to remove any.
+> - The comments were mostly about wording. The hung box is a good example. The NOC does get told when a box hangs, so the real gap is that we cannot
+>   recover it remotely.
+> - Priya and Tom added some new points. Two are new gaps: radio settings are not checked after an install, and some sites have no traffic shaping.
+>
+> **Next week**
+>
+> Round two should be quick since most of the list is agreed. I will see who is around, run it, then come back to you.
+
+**Changes:** Labels say something. Bullets differ in length and opening. Stock words gone (comprehensive, underscoring, ensuring, highlighting,
+streamlined, foster). Abstract claim ("sharpen the wording") replaced by a concrete case. People named. First person for what the writer will do. No
+heading echo. Measured: mean sentence 11 words, mean word 4.2 letters (a commercial detector rated the full email human-written).

@@ -12,11 +12,18 @@ AI writing has patterns. Predictable phrases, structures, rhythms. This skill te
 
 ```
 stop-slop/
-├── SKILL.md              # Core instructions
+├── SKILL.md                         # Core instructions
 ├── references/
-│   ├── phrases.md        # Phrases to remove
-│   ├── structures.md     # Structural patterns to avoid
-│   └── examples.md       # Before/after transformations
+│   ├── phrases.md                   # Phrases and stock AI words to remove
+│   ├── structures.md                # Structural patterns to avoid
+│   ├── examples.md                  # Before/after transformations
+│   ├── formats-and-audiences.md     # Email, chat, Word, slides, spreadsheets; who reads them
+│   ├── metrics.md                   # Burstiness, Flesch, MTLD, patterns: formulas, sources, limits
+│   └── learned.md                   # Dated lessons from real drafts
+├── scripts/
+│   ├── slop_metrics.py              # Measure a draft; list what to fix and what to reread
+│   ├── compare_drafts.py            # Proposed draft versus what the writer sent
+│   └── test_slop_metrics.py         # Offline tests
 ├── README.md
 └── LICENSE
 ```

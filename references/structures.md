@@ -65,7 +65,8 @@ These announce insight rather than deliver it.
 
 ## False Agency
 
-Giving inanimate things human verbs. Complaints don't "become" fixes. Bets don't "live or die." Decisions don't "emerge." A person does something to make those things happen. AI loves this because it avoids naming the actor.
+Giving inanimate things human verbs. Complaints don't "become" fixes. Bets don't "live or die." Decisions don't "emerge." A person does something to make those things happen. AI loves this because it
+avoids naming the actor.
 
 | Pattern | Problem |
 |---------|---------|
@@ -132,3 +133,42 @@ Wh- openers become a crutch. "What makes this hard is..." becomes "The constrain
 |---------|---------|
 | Lazy extremes (every, always, never, everyone, everybody, nobody) | False authority. Use specifics instead of sweeping claims. |
 | All adverbs (-ly words, "really," "just," "literally," "genuinely," "honestly," "simply," "actually") | Empty emphasis. See phrases.md for full list. |
+
+## Forced Triads
+
+Lists of exactly three by habit: "fast, reliable, and secure", three examples, three short sentences in a row.
+
+**Instead:** use the number of items that exist. Two is often enough; four is fine when there are four.
+
+## Repeated Openings and Identical Bullets
+
+Every bullet starts with a bold label and a colon, or with the same verb form, and runs to the same length. Paragraphs that make the same move in the same
+order.
+
+**Instead:** vary the openings; let some bullets be short. Drop the bold label when the bullet's first words already say it.
+
+## "-ing" Tails
+
+A clause hung on the end of a sentence to add significance: "..., highlighting the need for better monitoring", "..., ensuring that every site is covered",
+"..., reflecting the team's commitment".
+
+**Instead:** end the sentence. If the tail carries a fact, give it its own sentence with a subject: "We need better monitoring."
+
+## Staged Run-ups
+
+"Here is the thing:", "The answer? It is simple.", "What does this mean? It means..." before the point.
+
+**Instead:** state the point.
+
+## Heading Echo and Writing About the Document
+
+- A heading repeated in the first sentence under it ("**Next steps** ... The next steps are...").
+- Sentences about the text instead of its subject: "This email outlines", "In this section we will explore", "The following summarises".
+
+**Instead:** start with the content.
+
+## Decorative Formatting
+
+- Bold scattered through sentences for emphasis; title-case headings on every short section; emoji as bullets; a heading for a two-line section.
+- **Keep** headings, bold labels and bullets when the writer or the format wants them (a status email the writer likes structured, a report, a slide).
+  Then vary what sits inside them.
