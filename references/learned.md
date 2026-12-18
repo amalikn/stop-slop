@@ -11,6 +11,7 @@ repository is public).
 - [2026-12-18: a writer's own sentences are longer than the drafts](#2026-12-18-a-writers-own-sentences-are-longer-than-the-drafts)
 - [2026-12-18: comparing drafts needs tidy input](#2026-12-18-comparing-drafts-needs-tidy-input)
 - [2026-12-18: a bulk punctuation fix needs a word-for-word proof](#2026-12-18-a-bulk-punctuation-fix-needs-a-word-for-word-proof)
+- [2026-12-18: one readiness claim per piece of work](#2026-12-18-one-readiness-claim-per-piece-of-work)
 
 ## 2026-12-18: a structured status email rated human
 
@@ -67,3 +68,13 @@ repository is public).
 > and the rows they typed exactly as written. Turn "; x" into ". X" except before lower-case codes the project keeps lower-case; join name lists with commas
 > and "and". Prove it: every changed line has the same words in the same order, and the team's text is byte for byte the same. A first check that said
 > "changed" was a bug in the check itself (a regex that mangled rows); read the actual difference before believing either result.
+
+## 2026-12-18: one readiness claim per piece of work
+
+> **Learned 2026-12-18** · status email to a manager · VERIFIED_PRIMARY (draft and sent copy compared with compare_drafts.py) · Source: a sent status email ·
+> Falsifier: a writer merging two workstreams' states into one claim
+>
+> The draft said two pieces of work were "both ready for January"; the writer sent "the first is ready for January, as well as further work on the second". A
+> humanized sentence that bundles two items under one state upgrades the weaker one. Give each piece of work its own state (Technical coherence). The writer
+> also softened "I am working through the break" to "I am aiming to", and removed a claim about other people's plans: keep commitments as firm as the writer
+> can make them, and do not speak for others.
